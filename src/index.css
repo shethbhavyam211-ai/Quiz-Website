@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Nunito", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  @keyframes pulse-red {
+    0% { box-shadow: 0 0 0 0 rgba(250, 82, 82, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(250, 82, 82, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(250, 82, 82, 0); }
+  }
+
+  .timer-pulse {
+    animation: pulse-red 1.5s infinite;
+  }
+
+  .custom-shadow {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  }
+
+  .btn-primary {
+    background-color: #3B5BDB;
+    color: white;
+    transition: background-color 0.2s, transform 0.1s;
+  }
+
+  .btn-primary:hover {
+    background-color: #2F49B0;
+  }
+
+  .btn-primary:active {
+    transform: scale(0.98);
+  }
+
+  .badge-medium {
+    background-color: #FFF3BF;
+    color: #E67700;
+  }
+
+  .option-correct {
+    border: 2px solid #20C997;
+    background-color: #E6FCF5;
+    color: #099268;
+  }
+
+  .option-wrong {
+    border: 2px solid #FA5252;
+    background-color: #FFF5F5;
+    color: #C92A2A;
+  }
+
+  .rationale-box {
+    background-color: #F8F9FA;
+    border-left: 4px solid #3B5BDB;
+  }
+}
+
+

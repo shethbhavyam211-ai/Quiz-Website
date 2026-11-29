@@ -1,0 +1,6 @@
+{
+  "name": "ByteStart",
+  "description": "Structured quizzes and assessments for absolute beginners learning computer basics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
